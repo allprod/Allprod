@@ -8,6 +8,22 @@ My name is Allprod (but you can call me Entropy), I'm a fullstack developer and 
 {{- end}}
 
 
+#### 🏗️ Stuff i've done  
+- Applications Office at [Smart Zambia Institute](https://www.szi.gov.zm) [Stationed at [Ministry of Mines and Minerals Development](https://www.mmmd.gov.zm)]:
+    * Documented all proccured systems to improveservice delivery and fault resolution
+    * Led a multilateral disaster recovery team to resolve a critical application failure in my third month on assignment
+- Fullstack Developer at [Titl](https://www.titl.app/)
+    * Improved transaction logic and eliminated the occasional occurence of orphan records.
+    * Enhanced the onboarding application with offline first functionality.
+    * Added background synchronisation functionality to the application (with a fix for iphones which lack the API by design).
+    * Contributed to the plaform UIs and backend
+- Lead Fullstack Developet at [KualaTech](https://www.kuala.io)
+    * Developed the statistical model for vehicle value estimation
+    * Planed and tracked sprints
+    * Contributed to the platform UI and backend
+
+
+
 #### 📜 My recent blog posts
 {{range rss "https://allprod.github.io/posts/index.xml" 5}}
 - [{{.Title}}]({{.URL}}) ({{humanize .PublishedAt}})
@@ -36,13 +52,22 @@ My name is Allprod (but you can call me Entropy), I'm a fullstack developer and 
 <img align="center" alt="allprod's GitHub languages" src="https://gh-readme-stats-pied.vercel.app/api/top-langs?username=allprod&theme=transparent&layout=compact&hide_progress=true&langs_count=10&card_width=320"/>  
 <img align="center" alt="allprod's github streak stats" src="https://github-readme-streak-stats.herokuapp.com/?user=allprod"/>  
 
-Thanks for the viewing, every visit feeds the `capoo` and makes him ***loooonger***  
+Thanks for the viewing, every visit feeds the `capoo` and grows his power level  
 <img src="https://count.getloli.com/@allprod?theme=capoo-2" alt="allprod's github profile visit stats" />
 
 #### 📈 Contribution Graph  
 <img alt="allprod's recent contributions graph" src="https://github-readme-activity-graph.vercel.app/graph?username=allprod&theme=tokyo-night&bg_color=1a1b27&color=70a5fd&line=70a5fd&point=white&area=true&hide_border=true"/>
 
-
+#### 🎧 I'm currently listening to 
+<div align="center">
+    <a href="https://open.spotify.com/user/itisentropy">
+        <picture>
+            <source srcset="https://readme-spotified.vercel.app/api/spotify/?background_color=bbbbbb&border_color=ffffff" media="(prefers-color-scheme: light)" />
+            <source srcset="https://readme-spotified.vercel.app/api/spotify/" media="(prefers-color-scheme: dark)" />
+            <img src="https://readme-spotified.vercel.app/api/spotify" alt ="Graphic of the song allprod is currently listening to on spotify" />
+        </picture>
+    </a>
+</div>   
 
 
 #### 🏆 Trophies  
