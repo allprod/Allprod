@@ -4,8 +4,8 @@ My name is Allprod (but you can call me Entropy), I'm a fullstack developer and 
 
 #### 👷 Check out what I'm currently working on  
 
-- [allprod/Allprod](https://github.com/allprod/Allprod) -  (2 days ago)
-- [markdown-confluence/docs-markdown-confluence](https://github.com/markdown-confluence/docs-markdown-confluence) - Docs for Markdown Confluence Tools (6 months ago)
+- [allprod/Allprod](https://github.com/allprod/Allprod) -  (today)
+- [markdown-confluence/docs-markdown-confluence](https://github.com/markdown-confluence/docs-markdown-confluence) - Docs for Markdown Confluence Tools (7 months ago)
 
 
 #### 🏗️ Stuff i've done  
@@ -80,12 +80,10 @@ Thanks for the viewing, every visit feeds the `capoo` and grows his power level
 </div>   
 
 
-#### 🏆 Certifications
-While you're still here, might as well look at my certifications. Pretty cool, right?
+#### 🏆 Trophies  
+While you're still here, migh as well look at my trophies. Shiny, right?  
+<img alt="allprod's github trophies" src="https://github-profile-trophy.vercel.app/?username=allprod&row=2&column=3"/>
 
-<a href="https://certdirectory.io/profile/mwenimpako-paul-siame?utm_source=github&utm_medium=readme">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://certdirectory.io/badge/mwenimpako-paul-siame.svg?style=card&theme=dark">
-    <img alt="Mwenimpako Paul Siame on CertDirectory" src="https://certdirectory.io/badge/mwenimpako-paul-siame.svg?style=card">
-  </picture>
-</a>
+
+
+
