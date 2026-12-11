@@ -58,9 +58,15 @@ Thanks for the viewing, every visit feeds the `capoo` and makes him ***loooonger
 adding spotify in a bit
 
 
-#### 🏆 Trophies
-While you're still here, migh as well look at my trophies. Shiny, right?
-<img alt="allprod's github trophies" src="https://github-profile-trophy.vercel.app/?username=allprod&row=2&column=3"/>
+#### 🏆 Certifications
+While you're still here, might as well look at my certifications. Pretty cool, right?
+
+<a href="https://certdirectory.io/profile/mwenimpako-paul-siame?utm_source=github&utm_medium=readme">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://certdirectory.io/badge/mwenimpako-paul-siame.svg?style=card&theme=dark">
+    <img alt="Mwenimpako Paul Siame on CertDirectory" src="https://certdirectory.io/badge/mwenimpako-paul-siame.svg?style=card">
+  </picture>
+</a>
 
 
 
