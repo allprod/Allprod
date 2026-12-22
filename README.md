@@ -45,11 +45,11 @@ My name is Allprod (but you can call me Entropy), I'm a fullstack developer and 
 
 #### 👯 Check out some of my recent followers
 
+- [standardgalactic](https://github.com/standardgalactic)
 - [siamem](https://github.com/siamem)
 - [shakiliitju](https://github.com/shakiliitju)
 - [lrepo52](https://github.com/lrepo52)
 - [slavaGanzin](https://github.com/slavaGanzin)
-- [Connor9994](https://github.com/Connor9994)
 
 
 #### 📫 How to reach me
