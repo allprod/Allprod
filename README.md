@@ -4,7 +4,7 @@ My name is Allprod (but you can call me Entropy), I'm a fullstack developer and 
 
 #### 👷 Check out what I'm currently working on  
 
-- [allprod/Allprod](https://github.com/allprod/Allprod) -  (2 days ago)
+- [allprod/Allprod](https://github.com/allprod/Allprod) -  (1 day ago)
 - [markdown-confluence/docs-markdown-confluence](https://github.com/markdown-confluence/docs-markdown-confluence) - Docs for Markdown Confluence Tools (7 months ago)
 
 
@@ -45,11 +45,11 @@ My name is Allprod (but you can call me Entropy), I'm a fullstack developer and 
 
 #### 👯 Check out some of my recent followers
 
+- [honeydatax](https://github.com/honeydatax)
 - [standardgalactic](https://github.com/standardgalactic)
 - [siamem](https://github.com/siamem)
 - [shakiliitju](https://github.com/shakiliitju)
 - [lrepo52](https://github.com/lrepo52)
-- [slavaGanzin](https://github.com/slavaGanzin)
 
 
 #### 📫 How to reach me
